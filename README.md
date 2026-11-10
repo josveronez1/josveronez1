@@ -11,7 +11,7 @@ Trabalho com integrações, automações e software sob medida na **Veronez Tech
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,vue,nodejs,express,postgres,docker,linux,git,py" />
+<img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,vue,nodejs,express,postgres,mysql,docker,linux,git,py" />
 
 - **Backend:** Java / Spring Boot, Node.js / Express, PostgreSQL, Flyway
 - **Frontend:** React, Vue, TypeScript
