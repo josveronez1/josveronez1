@@ -6,7 +6,7 @@
 
 ---
 
-Trabalho com integrações, automações e software sob medida na **Veronez Tech**, começando pelo mapeamento dos processos do cliente.
+Trabalho com integrações, automações e software sob medida na <a href="https://veroneztech.com/">**Veronez Tech**</a>, começando pelo mapeamento dos processos do cliente.
 
 ## Stack
 
