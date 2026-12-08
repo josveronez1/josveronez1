@@ -10,9 +10,9 @@ Trabalho com integrações, automações e software sob medida na **Veronez Tech
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,vue,nodejs,express,postgres,mysql,docker,linux,git,py" />
+<img src="https://skillicons.dev/icons?i=java,spring,js,react,nodejs,express,postgres,mysql,docker,linux,py" />
 
 - **Backend:** Java / Spring Boot, Node.js / Express, PostgreSQL, MySQL, Flyway
-- **Frontend:** React, Vue, TypeScript
+- **Frontend:** React, TypeScript
 - **ERP:** NetSuite (SuiteScript, SuiteQL, SDF)
 - **Infra:** Docker Compose, Caddy, Portainer, Ubuntu Server
