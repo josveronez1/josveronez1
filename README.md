@@ -6,7 +6,10 @@
 
 ---
 
-Trabalho com integrações, automações e software sob medida na <a href="https://veroneztech.com/">**Veronez Tech**</a>, começando pelo mapeamento dos processos do cliente.
+### Atuação
+
+- **Desenvolvedor & Arquiteto de Sistemas — <a href="https://veroneztech.com/">Veronez Tech</a>:** Trabalho com integrações, automações e software sob medida, começando pelo mapeamento dos processos do cliente para desenhar e implementar soluções alinhadas à operação.
+- **Especialista em Automação e Sistemas — <a href="https://veronezseguros.com/">Veronez Corretora de Seguros</a>:** Atuo na estrutura de tecnologia e na automação de processos da corretora. Mapeio rotinas, transformo tarefas manuais e repetitivas em fluxos automatizados e mantenho a infraestrutura tecnológica que sustenta a operação — ganhando eficiência, reduzindo erros e liberando o time para o atendimento aos clientes.
 
 ## Stack
 
