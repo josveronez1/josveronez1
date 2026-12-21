@@ -1,4 +1,4 @@
-<h1 align="center">José Veronez de Carvalho</h1>
+<h1 align="center">José Veronez</h1>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jos%C3%A9-veronez-449136270">LinkedIn</a>
